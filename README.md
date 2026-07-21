@@ -90,10 +90,10 @@ streamlit run app.py
 ![Candidat unique](assets/screenshot_candidat_unique.png)
 
 ### Batch CSV — plusieurs candidats
-![Batch CSV](assets/screenshot_batch_csv.png)
+![Batch CSV](assets/screenshot_csv.png)
 
 ### Résultat de prédiction
-![Résultat](assets/screenshot_resultat.png)
+![Résultat](assets/screenshot_resultat_csv.png)
 
 ---
 
