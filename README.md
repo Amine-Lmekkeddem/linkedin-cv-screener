@@ -72,7 +72,7 @@ linkedin-recruitment-ml/
 
 ```bash
 # 1. Cloner le projet
-git clone https://github.com/<votre-username>/linkedin-recruitment-ml.git
+git clone https://github.com/Amine-Lmekkeddem/linkedin-recruitment-ml.git
 cd linkedin-recruitment-ml
 
 # 2. Installer les dépendances
